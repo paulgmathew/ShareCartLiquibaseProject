@@ -1,0 +1,11 @@
+# Liquibase connection properties template
+# Copy this file to liquibase.properties and fill in your values.
+# Do NOT commit liquibase.properties with real credentials.
+
+changeLogFile=db/changelog/db.changelog-master.yaml
+driver=org.postgresql.Driver
+url=jdbc:postgresql://localhost:5432/sharecart
+username=your_username
+password=your_password
+defaultSchemaName=public
+liquibase.hub.mode=off

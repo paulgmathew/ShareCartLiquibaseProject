@@ -1,0 +1,15 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/migrations/001-enable-pgcrypto.sql
+  - include:
+      file: db/changelog/migrations/002-create-users.sql
+  - include:
+      file: db/changelog/migrations/003-create-shopping-lists.sql
+  - include:
+      file: db/changelog/migrations/004-create-list-members.sql
+  - include:
+      file: db/changelog/migrations/005-create-items.sql
+  - include:
+      file: db/changelog/migrations/006-create-item-history.sql
+  - include:
+      file: db/changelog/migrations/007-create-indexes.sql
